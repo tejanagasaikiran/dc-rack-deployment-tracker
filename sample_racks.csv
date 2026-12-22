@@ -1,0 +1,5 @@
+rack_id,site,status,owner,blocker,minutes_saved
+RACK-001,London,complete,Teja,,7
+RACK-002,London,in_progress,Team A,,5
+RACK-003,Paris,blocked,Team B,Fibre label mismatch,0
+RACK-004,Calgary,complete,Team C,,8
